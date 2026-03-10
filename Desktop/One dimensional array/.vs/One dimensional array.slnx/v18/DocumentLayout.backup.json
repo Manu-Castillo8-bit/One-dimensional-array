@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\One dimensional array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|c:\\users\\user\\desktop\\one dimensional array\\one dimensional array\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|solutionrelative:one dimensional array\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|c:\\users\\user\\desktop\\one dimensional array\\one dimensional array\\categoryusearraysessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|solutionrelative:one dimensional array\\categoryusearraysessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|c:\\users\\user\\desktop\\one dimensional array\\one dimensional array\\categoryusearraysessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|solutionrelative:one dimensional array\\categoryusearraysessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|c:\\users\\user\\desktop\\one dimensional array\\one dimensional array\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6551402A-622C-4BDB-A963-3C9C4A83100E}|One dimensional array\\One dimensional array.csproj|solutionrelative:one dimensional array\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "One dimensional array\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\WebForm1.aspx",
+              "RelativeToolTip": "One dimensional array\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T04:34:40.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryUseArraySessionVariables.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\CategoryUseArraySessionVariables.aspx.cs",
+              "RelativeDocumentMoniker": "One dimensional array\\CategoryUseArraySessionVariables.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\CategoryUseArraySessionVariables.aspx.cs",
+              "RelativeToolTip": "One dimensional array\\CategoryUseArraySessionVariables.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:59:38.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryUseArraySessionVariables.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\CategoryUseArraySessionVariables.aspx",
+              "RelativeDocumentMoniker": "One dimensional array\\CategoryUseArraySessionVariables.aspx",
+              "ToolTip": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\CategoryUseArraySessionVariables.aspx",
+              "RelativeToolTip": "One dimensional array\\CategoryUseArraySessionVariables.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T04:54:25.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "One dimensional array\\WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\One dimensional array\\One dimensional array\\WebForm1.aspx.cs",
+              "RelativeToolTip": "One dimensional array\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:40:27.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
